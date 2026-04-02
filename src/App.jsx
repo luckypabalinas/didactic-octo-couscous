@@ -2,6 +2,7 @@ import "./App.css";
 import Header from "./components/Header";
 import Counter from "./components/Counter";
 import TodoApp from "./components/TodoApp";
+import Backend from "./components/Backend";
 
 function App() {
   return (
@@ -14,6 +15,7 @@ function App() {
 
       <Counter />
       <TodoApp />
+      <Backend />
     </>
   );
 }
